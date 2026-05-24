@@ -1,0 +1,260 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"texture": "textures/entity/phantom/phantom.png",
+	"models": [
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0.5, -5, 0],
+			"boxes": [
+				{
+					"coordinates": [-2.5, 4, 0, 5, 1, 9],
+					"uvNorth": [9, 19, 14, 20],
+					"uvEast": [0, 19, 9, 20],
+					"uvSouth": [23, 19, 28, 20],
+					"uvWest": [14, 19, 23, 20],
+					"uvUp": [14, 17, 9, 8],
+					"uvDown": [19, 8, 14, 17]
+				},
+				{"coordinates": [-2.5, 6, 5, 5, 1, 9], "textureOffset": [0, 8]},
+				{
+					"coordinates": [-1.5, 4.75, -13, 3, 3, 3],
+					"uvNorth": [5, 6, 12, 8],
+					"uvEast": [4.4, 6, 5, 8],
+					"uvSouth": [17, 6, 24, 8],
+					"uvWest": [12, 6, 12.6, 8],
+					"uvUp": [12, 5, 5, 4.4],
+					"uvDown": [19, 4.4, 12, 5]
+				},
+				{
+					"coordinates": [-1.5, 4.75, -10, 3, 3, 1],
+					"uvNorth": [5, 6, 12, 8],
+					"uvEast": [4.2, 6, 4.4, 8],
+					"uvSouth": [17, 6, 24, 8],
+					"uvWest": [12.6, 6, 12.8, 8],
+					"uvUp": [12, 4.4, 5, 4.2],
+					"uvDown": [19, 4.2, 12, 4.4]
+				},
+				{
+					"coordinates": [-1.5, 4.75, -9, 3, 3, 21],
+					"uvNorth": [5, 6, 12, 8],
+					"uvEast": [0, 6, 4.2, 8],
+					"uvSouth": [17, 6, 24, 8],
+					"uvWest": [12.8, 6, 17, 8],
+					"uvUp": [12, 4.2, 5, 0],
+					"uvDown": [19, 0, 12, 4.2]
+				},
+				{"coordinates": [-8.5, 6, 5, 2, 1, 9], "textureOffset": [27, 12]},
+				{"coordinates": [-6.5, 6, 5, 4, 1, 7], "textureOffset": [27, 14]},
+				{"coordinates": [2.5, 6, 5, 4, 1, 7], "textureOffset": [27, 14]},
+				{"coordinates": [-14.5, 6, 5, 6, 1, 9], "textureOffset": [23, 12]},
+				{"coordinates": [-20.5, 6, 5, 6, 1, 9], "textureOffset": [23, 12]},
+				{
+					"coordinates": [-21.5, 6, 5, 1, 2, 9],
+					"uvNorth": [37, 33, 38, 34],
+					"uvEast": [16, 33, 25, 34],
+					"uvSouth": [47, 33, 48, 34],
+					"uvWest": [38, 33, 47, 34],
+					"uvUp": [38, 33, 37, 24],
+					"uvDown": [51, 24, 50, 33]
+				},
+				{"coordinates": [-1.5, 5, 9, 3, 2, 6], "textureOffset": [3, 20]},
+				{
+					"coordinates": [-1.5, 5, 15, 3, 2, 1],
+					"uvNorth": [9, 26, 12, 28],
+					"uvEast": [8, 26, 9, 28],
+					"uvSouth": [13, 26, 16, 28],
+					"uvWest": [12, 26, 13, 28],
+					"uvUp": [12, 26, 9, 25],
+					"uvDown": [15, 25, 12, 26]
+				},
+				{
+					"coordinates": [-1.5, 5, 16, 3, 2, 0],
+					"uvNorth": [9, 26, 12, 28],
+					"uvEast": [8, 26, 8, 28],
+					"uvSouth": [13, 26, 16, 28],
+					"uvWest": [13, 26, 13, 28],
+					"uvUp": [12, 25, 9, 25],
+					"uvDown": [15, 25, 12, 25]
+				},
+				{
+					"coordinates": [1.5, 5, 16, 3, 2, 0],
+					"uvNorth": [9, 26, 12, 28],
+					"uvEast": [8, 26, 8, 28],
+					"uvSouth": [13, 26, 16, 28],
+					"uvWest": [13, 26, 13, 28],
+					"uvUp": [12, 25, 9, 25],
+					"uvDown": [15, 25, 12, 25]
+				},
+				{
+					"coordinates": [-4.5, 5, 16, 3, 2, 0],
+					"uvNorth": [9, 26, 12, 28],
+					"uvEast": [8, 26, 8, 28],
+					"uvSouth": [13, 26, 16, 28],
+					"uvWest": [13, 26, 13, 28],
+					"uvUp": [12, 25, 9, 25],
+					"uvDown": [15, 25, 12, 25]
+				},
+				{
+					"coordinates": [-2.5, 5, 0, 5, 2, 9],
+					"uvNorth": [9, 17, 14, 19],
+					"uvEast": [0, 17, 9, 19],
+					"uvSouth": [23, 17, 28, 19],
+					"uvWest": [14, 17, 23, 19],
+					"uvUp": [14, 17, 9, 8],
+					"uvDown": [19, 8, 14, 17]
+				},
+				{"coordinates": [-1.5, 5, 15, 3, 2, 1], "textureOffset": [8, 25]},
+				{"coordinates": [-4.5, 5, 15, 3, 2, 1], "textureOffset": [8, 25]},
+				{"coordinates": [1.5, 5, 15, 3, 2, 1], "textureOffset": [8, 25]},
+				{"coordinates": [-1.5, 7, 15, 3, 2, 1], "textureOffset": [8, 25]},
+				{"coordinates": [-1.5, 3, 15, 3, 2, 1], "textureOffset": [8, 25]}
+			],
+			"submodels": [
+				{
+					"id": "body_sub_0",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [0, 0, 0],
+					"boxes": [
+						{"coordinates": [6.5, 6, 5, 2, 1, 9], "textureOffset": [23, 12]},
+						{"coordinates": [14.5, 6, 5, 6, 1, 9], "textureOffset": [23, 12]},
+						{"coordinates": [8.5, 6, 5, 6, 1, 9], "textureOffset": [23, 12]},
+						{
+							"coordinates": [8.5, 6, 5, 12, 1, 9],
+							"uvNorth": [37, 33, 25, 34],
+							"uvEast": [47, 33, 38, 34],
+							"uvSouth": [60, 33, 48, 34],
+							"uvWest": [25, 33, 16, 34],
+							"uvUp": [25, 33, 37, 24],
+							"uvDown": [38, 24, 50, 33]
+						},
+						{
+							"coordinates": [8.5, 6, 14, 12, 1, 0],
+							"uvNorth": [37, 33, 25, 34],
+							"uvEast": [47, 33, 47, 34],
+							"uvSouth": [60, 33, 48, 34],
+							"uvWest": [16, 33, 16, 34],
+							"uvUp": [25, 24, 37, 24],
+							"uvDown": [38, 24, 50, 24]
+						},
+						{
+							"coordinates": [0, 6, 0, 0, 1, 9],
+							"uvNorth": [16.5, 33, 16.5, 34],
+							"uvEast": [47, 33, 38, 34],
+							"uvSouth": [68.5, 33, 68.5, 34],
+							"uvWest": [25, 33, 16, 34],
+							"uvUp": [16.5, 33, 16.5, 24],
+							"uvDown": [29.5, 24, 29.5, 33]
+						},
+						{
+							"coordinates": [20, 6, 5, 0.5, 2, 9],
+							"uvNorth": [38, 33, 37.5, 34],
+							"uvEast": [47, 33, 38, 34],
+							"uvSouth": [47.5, 33, 47, 34],
+							"uvWest": [25, 33, 16, 34],
+							"uvUp": [37.5, 33, 38, 24],
+							"uvDown": [50.5, 24, 51, 33]
+						},
+						{"coordinates": [11.5, 6, 4, 7, 1, 1], "textureOffset": [32, 20]},
+						{"coordinates": [1.5, 6, 4, 10, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [12.5, 6, 2, 2, 1, 1], "textureOffset": [36, 20]},
+						{"coordinates": [1.5, 6, 2, 10, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-1.5, 5, -14, 3, 3, 1], "textureOffset": [34, 20]},
+						{"coordinates": [-1, 5.7, -15, 2, 2, 1], "textureOffset": [34, 20]},
+						{"coordinates": [11.5, 6, 1, 1, 1, 2], "textureOffset": [37, 19]},
+						{"coordinates": [0.5, 6, 0, 11, 1, 2], "textureOffset": [29, 19]},
+						{"coordinates": [11.5, 6, 3, 5, 1, 1], "textureOffset": [34, 20]},
+						{"coordinates": [1.5, 6, 3, 10, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [1.5, 6, -1, 9, 1, 1], "textureOffset": [32, 20]},
+						{"coordinates": [1.5, 6, -2, 7, 1, 1], "textureOffset": [34, 20]},
+						{"coordinates": [1.5, 6, -3, 5, 1, 1], "textureOffset": [36, 20]},
+						{"coordinates": [1.5, 6, -2, 5, 1, 1], "textureOffset": [36, 20]},
+						{"coordinates": [1.5, 6, -4, 3, 1, 1], "textureOffset": [38, 20]},
+						{"coordinates": [1.5, 6, -5, 1, 1, 1], "textureOffset": [40, 20]},
+						{"coordinates": [-18.5, 6, 4, 9, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-9.5, 6, 4, 8, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-9.5, 6, 3, 8, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-16.5, 6, 3, 7, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [1.5, 6, -5, 1, 1, 1], "textureOffset": [40, 20]},
+						{"coordinates": [-3.5, 6, 2, 2, 1, 1], "textureOffset": [36, 20]},
+						{"coordinates": [-6.5, 6, 3, 5, 1, 1], "textureOffset": [34, 20]},
+						{"coordinates": [-16.5, 6, 3, 10, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-14.5, 6, 2, 11, 1, 1], "textureOffset": [31, 20]},
+						{"coordinates": [-10.5, 6, -1, 9, 1, 1], "textureOffset": [32, 20]},
+						{"coordinates": [-8.5, 6, -2, 7, 1, 1], "textureOffset": [34, 20]},
+						{"coordinates": [-6.5, 6, -3, 5, 1, 1], "textureOffset": [36, 20]},
+						{"coordinates": [-4.5, 6, -4, 3, 1, 1], "textureOffset": [38, 20]},
+						{"coordinates": [-2.5, 6, -5, 1, 1, 1], "textureOffset": [40, 20]},
+						{"coordinates": [-12.5, 6, 0, 11, 1, 2], "textureOffset": [29, 19]},
+						{"coordinates": [-6.5, 6, 2, 1, 1, 1], "textureOffset": [38, 20]}
+					]
+				}
+			]
+		},
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0.5, -3.75, 8]
+		},
+		{
+			"part": "left_wing",
+			"id": "left_wing",
+			"invertAxis": "xy",
+			"translate": [2.5, -7, 8]
+		},
+		{
+			"part": "left_wing_tip",
+			"id": "left_wing_tip",
+			"invertAxis": "xy",
+			"translate": [8.5, -7, 8]
+		},
+		{
+			"part": "right_wing",
+			"id": "right_wing",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-2.5, -7, 8]
+		},
+		{
+			"part": "right_wing_tip",
+			"id": "right_wing_tip",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [-8.5, -7, 8]
+		},
+		{
+			"part": "tail",
+			"id": "tail",
+			"invertAxis": "xy",
+			"translate": [0.5, -7, -1]
+		},
+		{
+			"part": "tail3",
+			"id": "tail3",
+			"invertAxis": "xy",
+			"translate": [0.5, -7, -1]
+		},
+		{
+			"part": "right_wing2",
+			"id": "right_wing2",
+			"invertAxis": "xy",
+			"translate": [-3, 0, -5]
+		},
+		{
+			"part": "right_wing3",
+			"id": "right_wing3",
+			"invertAxis": "xy",
+			"translate": [-11, 0, -5]
+		},
+		{
+			"part": "tail2",
+			"id": "tail2",
+			"invertAxis": "xy",
+			"translate": [0.5, -6.5, -7]
+		}
+	]
+}

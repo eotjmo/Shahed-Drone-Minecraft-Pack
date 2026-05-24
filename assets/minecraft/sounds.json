@@ -1,0 +1,26 @@
+{
+  "entity.phantom.ambient": {
+    "replace": true,
+    "sounds": [ "drone" ]
+  },
+  "entity.phantom.swoop": {
+    "replace": true,
+    "sounds": [ "drone" ]
+  },
+  "entity.phantom.hurt": {
+    "replace": true,
+    "sounds": [ "drone" ]
+  },
+  "entity.phantom.death": {
+    "replace": true,
+    "sounds": [ "drone" ]
+  },
+  "entity.phantom.flap": {
+    "replace": true,
+    "sounds": [ "silence" ]
+  },
+  "entity.generic.explode": {
+    "replace": true,
+    "sounds": [ "shahed_boom" ]
+  }
+}
